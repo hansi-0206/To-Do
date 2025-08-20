@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "text": "Happy",
+    "completed": true,
+    "dueDate": "2025-08-20",
+    "priority": "medium"
+  },
+  {
+    "id": 3,
+    "text": "Sleep",
+    "completed": true,
+    "dueDate": "2025-08-20",
+    "priority": "high"
+  }
+]
